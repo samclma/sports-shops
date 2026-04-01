@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nike</title>
+    <style>
+        /* GENERAL */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            color: #333;
+        }
+
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 12px 0;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: #ff9900; }
+        nav a.active { color: #ff9900; }
+
+        .container {
+            background-color: #fff;
+            width: 90%;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .container:hover { transform: translateY(-3px); }
+
+        h1, h2 { text-align: center; margin-bottom: 15px; }
+        h1 { font-size: 32px; color: #111; }
+        h2 { font-size: 24px; color: #555; }
+
+        p { text-align: justify; line-height: 1.7; margin: 12px 0; }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+            max-width: 90%;
+            height: auto;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05) rotate(-1deg);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        a { color: #0066cc; text-decoration: none; transition: color 0.3s; }
+        a:hover { color: #ff6600; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="sports.html">Home</a>
+    <a href="nike.html" class="active">Nike</a>
+    <a href="adidas.html">Adidas</a>
+    <a href="puma.html">Puma</a>
+</nav>
+
+<div class="container">
+    <h1>Nike</h1>
+    <h2>Our Story</h2>
+
+    <p>Nike was founded in 1964 by Phil Knight and Bill Bowerman. Today it’s one of the biggest sports brands in the world.</p>
+    <p>Nike is famous for its Swoosh logo and the slogan "Just Do It." The brand makes shoes, clothing, and sports equipment for everyone.</p>
+    <p>Nike works with top athletes worldwide, creating products that blend performance with modern design.</p>
+    <p>Its products are popular for sports, fashion, and casual everyday wear, making Nike a household name.</p>
+
+    <img src="nike.jpg" alt="Nike sneakers">
+    <img src="nike1.jpg" alt="Nike sportswear">
+    <img src="nike2.jpg" alt="Nike football boots">
+
+    <p><a href="https://www.nike.com" target="_blank">Visit Nike official website</a></p>
+</div>
+
+</body>
+</html>
